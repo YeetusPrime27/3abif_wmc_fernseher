@@ -19,28 +19,73 @@
             padding-top: 10px;
             padding-bottom: 10px;
         }
-        nav {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-            justify-items: center;
-            background-color: #704637;
-            padding: 15px;
+        h2 {
+            color:#ad6949;
         }
+        
+
+        .nav_top {
+            background-color: #704637;
+            padding: 0 15px;
+        }
+        .nav_top nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: clamp(20px, 8vw, 120px);
+
+        }
+        .nav_top a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            transition: background-color 0.4s ease;
+        }
+        .nav_top a:hover {
+            background-color: rgb(243, 85, 0);
+        }
+
+
+
+        .body_split {
+            background-color: #f8eee6;
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 2%;
+            padding: 1.5%;
+        }
+        .body_split div {
+            padding: 0 2%;
+            border-radius: 10px;
+            background-color: #ffffff;
+            border: 1px solid silver;
+        }
+
+
+        .nav_side h2 {
+            margin-left: 8%;
+        }
+        .nav_side a {
+            display: block;
+            justify-content: center;
+            margin-left: 8%;
+
+            padding-top: 15px;
+            padding-bottom: 15px;
+            text-decoration: none;
+            color: #243247;
+        }
+        .nav_side a:hover {
+            background-color: rgb(243, 85, 0);
+        }
+
+
+
         footer {
             background-color: #704637;
             text-align: center;
             color: white;
             padding: 10px;
-        }
-        a {
-            color: white;
-            text-decoration: none;
-        }
-
-
-        h2 {
-            color: rgb(98, 76, 44);
-            border-bottom: 3px solid black;
         }
         
         img {
@@ -59,8 +104,8 @@
     </div>
     <!--HEADER END-->
 
-    <!--NAVIGATION BAR-->
-    <div>
+    <!--NAVIGATION BAR TOP-->
+    <div class="nav_top">
         <nav>
             <a href="index.html">Startseite</a>
             <a href="#fernseher">Fernseher</a>
@@ -69,46 +114,65 @@
             <a href="#">Kontakt</a>
         </nav>
     </div>
-    <!--NAVIGATION BAR END-->
+    <!--NAVIGATION BAR TOP END-->
+    <!--BODY SPLIT -->
+    <div class="body_split">
+        <!--NAV LEFT-->
+        <div>
+            <nav class="nav_side">
+                <h2>Navigation</h2>
+                <a href="index.html">Über Fernseher</a>
+                <a href="#fernseher">Eigenschaften</a>
+                <a href="#vorteile">Vorteile</a>
+                <a href="#tipps">Tipps</a>
+                <a href="#">Meine Einschätzung</a>
+                <a href="#">Weitere Informationen</a>
+            </nav>
+        </div>
+        <!--NAV LEFT END-->
+        <!--MAIN CONTENT RIGHT DIV-->
+        <div>
+            <h2 id="fernseher">Samsung – Smart-TV</h2>
+            <p>Ein Fernseher bringt Filme, Nachrichten und Sport ins Wohnzimmer. Moderne Geräte bieten oft zusätzliche Internetfunktionen.</p>
+            
+            <h1>Unser Beispiel: Samsung – Smart-TV</h1>
+            <img src="img/tv.png">
 
-    <h2 id="fernseher">Samsung – Smart-TV</h2>
-    <p>Ein Fernseher bringt Filme, Nachrichten und Sport ins Wohnzimmer. Moderne Geräte bieten oft zusätzliche Internetfunktionen.</p>
-    
-    <h1>Unser Beispiel: Samsung – Smart-TV</h1>
-    <img src="img/tv.png">
+            <h2>Eigenschafte</h2>
+                <ul>
+                    <li><strong>Hersteller:</strong> Samsung</li>  
+                    <li><strong>Bildschirmdiagonale (Zoll):</strong> 55</li>  
+                    <li><strong>Smart-TV:</strong> Ja</li>      
+                </ul>
+            
+            <h2 id="vorteile">Vorteile unseres Fernseher-Modells</h2>
+                <ul>
+                    <li>Großes Bild</li>
+                    <li>Klare Darstellung</li>
+                    <li>Viele Programme</li>
+                    <li>Gemeinsame Filmabende</li>
+                    <li>Einfacher Zugang zu Medien</li>
+                </ul>
 
-    <h2>Eigenschafte</h2>
-        <ul>
-            <li><strong>Hersteller:</strong> Samsung</li>  
-            <li><strong>Bildschirmdiagonale (Zoll):</strong> 55</li>  
-            <li><strong>Smart-TV:</strong> Ja</li>      
-        </ul>
-    
-    <h2 id="vorteile">Vorteile unseres Fernseher-Modells</h2>
-        <ul>
-            <li>Großes Bild</li>
-            <li>Klare Darstellung</li>
-            <li>Viele Programme</li>
-            <li>Gemeinsame Filmabende</li>
-            <li>Einfacher Zugang zu Medien</li>
-        </ul>
+            <h2 id="tipps">Tipps rund um Fernseher</h2>
+                <ol>
+                    <li>Bildschirm vorsichtig reinigen</li>
+                    <li>Gerät sicher aufstellen</li>
+                    <li>Lautstärke angemessen halten</li>
+                    <li>Energiesparmodus nutzen</li>
+                    <li>Abstand zum Bildschirm beachten</li>            
+                </ol>
+            <p><strong>Wichtig:</strong> Achten Sie auf eine passende Auswahl und einen sorgfältigen Umgang mit dem Thema <strong>Fernseher</strong>.</p>
 
-    <h2 id="tipps">Tipps rund um Fernseher</h2>
-        <ol>
-            <li>Bildschirm vorsichtig reinigen</li>
-            <li>Gerät sicher aufstellen</li>
-            <li>Lautstärke angemessen halten</li>
-            <li>Energiesparmodus nutzen</li>
-            <li>Abstand zum Bildschirm beachten</li>            
-        </ol>
-    <p><strong>Wichtig:</strong> Achten Sie auf eine passende Auswahl und einen sorgfältigen Umgang mit dem Thema <strong>Fernseher</strong>.</p>
+            <h2>Meine Einschätzung</h2>
+            <p><em>Ich würde ein Gerät mit guter Bildqualität und einfacher Bedienung wählen.</em></p>
 
-    <h2>Meine Einschätzung</h2>
-    <p><em>Ich würde ein Gerät mit guter Bildqualität und einfacher Bedienung wählen.</em></p>
-
-    <h2>Weitere Informationen</h2>
-    <a href="https://de.wikipedia.org/wiki/Spezial:Suche?search=Fernseher">Mehr über Fernseher erfahren</a>
-
+            <h2>Weitere Informationen</h2>
+            <a href="https://de.wikipedia.org/wiki/Spezial:Suche?search=Fernseher">Mehr über Fernseher erfahren</a>
+        </div>
+        <!--MAIN CONTENT RIGHT DIV END-->
+    </div>
+    <!--BODY SPLIT END-->
     <!--FOOTER-->
     <div>
         <footer>

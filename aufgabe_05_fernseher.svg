@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1450" viewBox="0 0 1100 1450" role="img" aria-label="Skizze der Fernseher-Webseite">
+<rect width="1100" height="1450" fill="#f3f6fa"/><rect x="35" y="24" width="1030" height="1400" rx="12" fill="#f8eee6" stroke="#d4dee7" stroke-width="2"/>
+<rect x="35" y="24" width="1030" height="101" rx="12" fill="#ad6949"/>
+<text x="550" y="80" fill="white" font-size="30" font-weight="bold" text-anchor="middle" font-family="Arial, sans-serif">Fernseher: Filme und Serien zu Hause</text>
+<rect x="35" y="124" width="1030" height="56" fill="#704637"/>
+<text x="140" y="159" fill="white" font-size="18" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Startseite</text>
+<text x="340" y="159" fill="white" font-size="18" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Fernseher</text>
+<text x="540" y="159" fill="white" font-size="18" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Vorteile</text>
+<text x="740" y="159" fill="white" font-size="18" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Tipps</text>
+<text x="940" y="159" fill="white" font-size="18" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Kontakt</text>
+<rect x="60" y="201" width="231" height="1130" rx="6" fill="white" stroke="#ccd5df"/><rect x="310" y="201" width="730" height="1130" rx="6" fill="white" stroke="#ccd5df"/>
+<text x="83" y="245" fill="#ad6949" font-size="23" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Navigation</text>
+<text x="83" y="294" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Über Fernseher</text>
+<text x="83" y="354" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Eigenschaften</text>
+<text x="83" y="414" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Vorteile</text>
+<text x="83" y="474" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Tipps</text>
+<text x="83" y="534" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Meine Einschätzung</text>
+<text x="83" y="594" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Weitere Informationen</text>
+<text x="348" y="248" fill="#ad6949" font-size="25" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Samsung – Smart-TV</text>
+<text x="348" y="282" fill="#243247" font-size="16" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Vorstellung und Informationen zum Thema</text>
+<text x="348" y="330" fill="#ad6949" font-size="22" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Unser Beispiel: Samsung – Smart-TV</text>
+<line x1="348" y1="339" x2="988" y2="339" stroke="#ad6949" stroke-width="2"/>
+<rect x="348" y="356" width="300" height="162" rx="7" fill="#edf1f6" stroke="#bac8d5" stroke-dasharray="6 5"/>
+<text x="498" y="421" fill="#75859b" font-size="28" font-weight="bold" text-anchor="middle" font-family="Arial, sans-serif">BILD</text>
+<text x="498" y="452" fill="#75859b" font-size="17" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">Fernseher</text>
+<rect x="545" y="371" width="90" height="35" rx="4" fill="#ad6949"/>
+<text x="590" y="395" fill="white" font-size="15" font-weight="bold" text-anchor="middle" font-family="Arial, sans-serif">55 Bildsc…</text>
+<text x="348" y="563" fill="#ad6949" font-size="22" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Eigenschaften</text>
+<line x1="348" y1="572" x2="988" y2="572" stroke="#ad6949" stroke-width="2"/>
+<text x="363" y="601" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Hersteller: Samsung</text>
+<text x="363" y="632" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Bildschirmdiagonale (Zoll): 55</text>
+<text x="363" y="663" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Smart-TV: Ja</text>
+<text x="348" y="741" fill="#ad6949" font-size="22" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Vorteile</text>
+<line x1="348" y1="750" x2="988" y2="750" stroke="#ad6949" stroke-width="2"/>
+<text x="363" y="779" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Großes Bild</text>
+<text x="363" y="810" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Klare Darstellung</text>
+<text x="363" y="841" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Viele Programme</text>
+<text x="363" y="872" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Gemeinsame Filmabende</text>
+<text x="363" y="903" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">• Einfacher Zugang zu Medien</text>
+<text x="348" y="966" fill="#ad6949" font-size="22" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Tipps</text>
+<line x1="348" y1="975" x2="988" y2="975" stroke="#ad6949" stroke-width="2"/>
+<text x="363" y="1004" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">1. Bildschirm vorsichtig reinigen</text>
+<text x="363" y="1035" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">2. Gerät sicher aufstellen</text>
+<text x="363" y="1066" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">3. Lautstärke angemessen halten</text>
+<text x="363" y="1097" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">4. Energiesparmodus nutzen</text>
+<text x="363" y="1128" fill="#243247" font-size="17" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">5. Abstand zum Bildschirm beachten</text>
+<text x="348" y="1198" fill="#ad6949" font-size="22" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Meine Einschätzung</text>
+<line x1="348" y1="1207" x2="988" y2="1207" stroke="#ad6949" stroke-width="2"/>
+<text x="363" y="1234" fill="#243247" font-size="16" font-weight="normal" text-anchor="start" font-family="Arial, sans-serif">Persönliche Einschätzung zum Thema</text>
+<text x="348" y="1289" fill="#ad6949" font-size="17" font-weight="bold" text-anchor="start" font-family="Arial, sans-serif">Weitere Informationen: Link zum Thema</text>
+<rect x="35" y="1347" width="1030" height="77" rx="6" fill="#704637"/>
+<text x="550" y="1393" fill="white" font-size="19" font-weight="normal" text-anchor="middle" font-family="Arial, sans-serif">© 2026 Fernseher: Filme und Serien zu Hause</text>
+<rect x="921" y="1310" width="111" height="47" rx="7" fill="#ad6949" stroke="white" stroke-width="2"/>
+<text x="977" y="1340" fill="white" font-size="19" font-weight="bold" text-anchor="middle" font-family="Arial, sans-serif">Chat</text>
+</svg>
